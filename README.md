@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Harshal Patil 👋
 
-<!--
-**harshalpatil8411/harshalpatil8411** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA student at **H. R. Patel Arts & Science College, Shirpur**  
+💻 Aspiring **Software Developer**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m building my skills in software development and exploring ideas that can make learning and career planning easier.
+
+## Skills
+
+- C++
+- HTML
+- CSS
+- JavaScript
+
+## Projects & Concepts
+
+- **Career Guidance 360** — a project/concept focused on career guidance.
+- **StudyNest** — a project/concept focused on study and learning.
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/harshal-patil-7584193b1)
+- [Instagram](https://www.instagram.com/harshal_patil82?gwpx=ZWQ5MWQxNjAwM2px)
