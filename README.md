@@ -1,7 +1,6 @@
 <div align="center">
-  <h1>Harshal Patil</h1>
-  <p><strong>Aspiring Software Developer</strong> &nbsp;·&nbsp; BCA Student</p>
-  <p><strong>H. R. Patel Arts &amp; Science College</strong> &nbsp;·&nbsp; Shirpur</p>
+  <img src="./assets/profile-banner.svg" alt="Harshal Patil — aspiring software developer" width="100%">
+  <p><strong>BCA student at H. R. Patel Arts &amp; Science College</strong> &nbsp;·&nbsp; Shirpur</p>
   <p>
     <a href="https://www.linkedin.com/in/harshal-patil-7584193b1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
     <a href="https://www.instagram.com/harshal_patil82?gwpx=ZWQ5MWQxNjAwM2px"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
