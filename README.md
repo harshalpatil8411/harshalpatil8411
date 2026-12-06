@@ -1,25 +1,43 @@
-# Hi, I'm Harshal Patil 👋
+<div align="center">
+  <h1>Harshal Patil</h1>
+  <p><strong>Aspiring Software Developer</strong> &nbsp;·&nbsp; BCA Student</p>
+  <p>H. R. Patel Arts &amp; Science College &nbsp;·&nbsp; Shirpur</p>
+  <p>
+    <a href="https://www.linkedin.com/in/harshal-patil-7584193b1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+    <a href="https://www.instagram.com/harshal_patil82?gwpx=ZWQ5MWQxNjAwM2px"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  </p>
+</div>
 
-🎓 BCA student at **H. R. Patel Arts & Science College, Shirpur**  
-💻 Aspiring **Software Developer**
+---
 
-## About Me
+### 👨‍💻 About
 
-I’m building my skills in software development and exploring ideas that can make learning and career planning easier.
+I’m a BCA student building a foundation in software development and working toward a career as a **Software Developer**.
 
-## Skills
+### 🧰 Tech Stack
 
-- C++
-- HTML
-- CSS
-- JavaScript
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+</p>
 
-## Projects & Concepts
+### 💡 Projects & Concepts
 
-- **Career Guidance 360** — a project/concept focused on career guidance.
-- **StudyNest** — a project/concept focused on study and learning.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎯 Career Guidance 360</h4>
+      <p>A project concept focused on career guidance.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📚 StudyNest</h4>
+      <p>A project concept focused on study and learning.</p>
+    </td>
+  </tr>
+</table>
 
-## Connect with Me
+---
 
-- [LinkedIn](https://www.linkedin.com/in/harshal-patil-7584193b1)
-- [Instagram](https://www.instagram.com/harshal_patil82?gwpx=ZWQ5MWQxNjAwM2px)
+<p align="center"><sub>Learning, practicing, and growing one step at a time.</sub></p>
