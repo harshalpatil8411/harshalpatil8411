@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Harshal Patil — Software Developer</title>
+  <desc id="desc">A dark navy software development banner with blue and teal code-inspired details.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#102b49"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#42d6c5"/>
+      <stop offset="100%" stop-color="#62a9ff"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#9ac6f5" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+  <circle cx="1040" cy="54" r="180" fill="#3d88d8" opacity=".08"/>
+  <circle cx="1030" cy="342" r="210" fill="#42d6c5" opacity=".07"/>
+  <path d="M0 285H250L290 245H420" fill="none" stroke="url(#accent)" stroke-opacity=".38" stroke-width="2"/>
+  <path d="M815 75H930L968 113H1200M860 278H952L988 242H1200M1088 0V78L1055 111" fill="none" stroke="url(#accent)" stroke-opacity=".4" stroke-width="2"/>
+  <g fill="#70dacc" opacity=".75">
+    <circle cx="250" cy="285" r="4"/><circle cx="420" cy="245" r="4"/>
+    <circle cx="930" cy="75" r="4"/><circle cx="860" cy="278" r="4"/>
+    <circle cx="1088" cy="78" r="4"/>
+  </g>
+  <rect x="74" y="64" width="7" height="206" rx="3.5" fill="url(#accent)"/>
+  <text x="112" y="139" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="1.5">HARSHAL PATIL</text>
+  <text x="114" y="190" fill="#91a9c5" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="3">BCA STUDENT</text>
+  <text x="114" y="235" fill="#d7e6f8" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Aspiring Software Developer</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    <rect x="114" y="258" width="82" height="34" rx="17" fill="#163a5a" stroke="#3c82b6"/>
+    <text x="155" y="280" fill="#b8e2ff" text-anchor="middle">C++</text>
+    <rect x="207" y="258" width="82" height="34" rx="17" fill="#163a5a" stroke="#3c82b6"/>
+    <text x="248" y="280" fill="#b8e2ff" text-anchor="middle">HTML</text>
+    <rect x="300" y="258" width="70" height="34" rx="17" fill="#163a5a" stroke="#3c82b6"/>
+    <text x="335" y="280" fill="#b8e2ff" text-anchor="middle">CSS</text>
+    <rect x="381" y="258" width="128" height="34" rx="17" fill="#163a5a" stroke="#3c82b6"/>
+    <text x="445" y="280" fill="#b8e2ff" text-anchor="middle">JAVASCRIPT</text>
+  </g>
+  <g transform="translate(785 104)">
+    <rect width="330" height="156" rx="16" fill="#081421" stroke="#345979" stroke-width="2"/>
+    <path d="M0 42H330" stroke="#345979" stroke-width="2"/>
+    <circle cx="23" cy="21" r="5" fill="#f17b83"/>
+    <circle cx="43" cy="21" r="5" fill="#edc76a"/>
+    <circle cx="63" cy="21" r="5" fill="#69d4a8"/>
+    <text x="28" y="83" fill="#48d6c2" font-family="Menlo, Consolas, monospace" font-size="24">&lt;/&gt;</text>
+    <text x="95" y="83" fill="#91a9c5" font-family="Menlo, Consolas, monospace" font-size="19">build • learn • grow</text>
+    <rect x="28" y="108" width="116" height="5" rx="2.5" fill="#4aa5dd" opacity=".8"/>
+    <rect x="155" y="108" width="72" height="5" rx="2.5" fill="#42d6c5" opacity=".7"/>
+    <rect x="238" y="108" width="58" height="5" rx="2.5" fill="#8298b1" opacity=".55"/>
+  </g>
+</svg>
